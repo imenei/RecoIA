@@ -1,7 +1,4 @@
-git add -A
-git status --short
-git commit -m "feat: fiche formation, notation, redirection admin, centrage profil"
-git pushimport { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { ActivityService } from '../../core/activity.service';
